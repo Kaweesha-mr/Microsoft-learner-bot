@@ -21,7 +21,7 @@ def is_quiz_fully_answered(page):
 def main():
     with sync_playwright() as p:
         user_data_dir = "playwright_profile"
-        browser = p.chromium.launch_persistent_context(user_data_dir, headless=True)
+        browser = p.chromium.launch_persistent_context(user_data_dir, headless=False)
         page = browser.new_page()
         page.goto(COURSE_URL)
 
