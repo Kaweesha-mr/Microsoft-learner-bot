@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Playwright browser profiles
+playwright_profile/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyCharm
+.idea/
+*.iml
